@@ -1,0 +1,2 @@
+# myLMSinfographic
+infographic of MyLMS
